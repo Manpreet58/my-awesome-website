@@ -1,0 +1,2 @@
+name="manpreet"
+echo "$name"
